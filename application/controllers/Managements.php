@@ -82,7 +82,7 @@ class Managements extends REST_Controller
         $p = $_POST;$data=array_intersect_key($p,array_flip(['name','description','color','sort_order','status']));$data['updated_by']=$c['user'];
         $this->Members_model->update_category($c['org'],(int)$id,$data);return $this->response(['status' => true, 'message' => 'Category updated.'], 200);
     }
-    public function category_delete_post($id=null)
+    public function delete_post($id=null)
     {
         $message = [
             'status' => false,

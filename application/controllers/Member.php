@@ -110,7 +110,7 @@ class Member extends REST_Controller
         return $this->response(['status' => true, 'message' => 'Member created and awaiting approval.', 'data' => ['id' => $id, 'membership_number' => $member['membership_number'], 'membership_status' => 'PENDING']], 201);
     }
 
-    public function detail_get($id = null)
+    public function view_get($id = null)
     {
         $message = [
             'status' => false,

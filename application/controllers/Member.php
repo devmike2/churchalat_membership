@@ -5,7 +5,7 @@ use Restserver\Libraries\REST_Controller;
 require APPPATH . 'libraries/REST_Controller.php';
 require APPPATH . 'libraries/Format.php';
 
-class Members extends REST_Controller
+class Member extends REST_Controller
 {
     public function __construct($config='rest'){
         parent::__construct($config);

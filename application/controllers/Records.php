@@ -5,7 +5,7 @@ use Restserver\Libraries\REST_Controller;
 require APPPATH . 'libraries/REST_Controller.php';
 require APPPATH . 'libraries/Format.php';
 
-class Member_records extends REST_Controller
+class Records extends REST_Controller
 {
     private $tables = [
         'addresses' => 'ca_member_addresses',
